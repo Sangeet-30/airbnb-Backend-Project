@@ -1,7 +1,7 @@
 require("dotenv").config();
 const { MongoClient } = require("mongodb");
 
-const databaseName = process.env.MONGO_DB_NAME || "airbnb";
+const databaseName = process.env.MONGO_DB_NAME || "airbnb-version-3";
 
 let client;
 let db;
